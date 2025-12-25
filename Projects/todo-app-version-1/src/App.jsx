@@ -1,20 +1,13 @@
-import AppName from "./Components/AppName";
-import AddTodo from "./Components/AddTodo";
-import TodoItem1 from "./Components/TodoItem1";
-import TodoItem2 from "./Components/TodoItem2";
-import "./App.css";
+import { useState } from 'react'
 
 function App() {
+  
 
-  return <center className="todo-container">
-   <AppName/>
-   <AddTodo/>
-   <div className="items-container">
-   <TodoItem1/>
-   <TodoItem2/>
-   </div>
-    
-  </center>
+  return (
+    <>
+      <h1>Todo-app-version-1</h1>
+    </>
+  )
 }
 
 export default App

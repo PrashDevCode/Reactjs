@@ -1,0 +1,37 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.app {
+  min-height: 100vh;
+  transition: all 0.3s ease;
+  
+}
+.text{
+    display: flex;
+}
+
+.app.light {
+  background-color: #ffffff;
+  color: #2e2d2d;
+}
+
+
+.app.dark {
+  background-color: #3d3d3d;
+  color: #ffffff;
+}
+
+.navbar {
+  padding: 20px;
+  border-bottom: 1px solid gray;
+}
+.btn{
+    border-radius: 5px;
+    background-color: gray;
+    color: white;
+    font-weight: 500;
+    margin: 5px;
+    padding: 5px;
+
+}

@@ -1,6 +1,6 @@
 function  Chai() {
     return (
-        <h3>chai is Vite</h3>
+        <h1 style={{backgroundColor:"mediumseagreen",textAlign:"center"}}>React.js  with  Vite</h1>
     )
 }
 export default Chai
